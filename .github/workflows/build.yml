@@ -76,7 +76,6 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: PhotoSweep-V${{ env.APP_VERSION }}
-          path: |
-            src/PhotoSweep-V${{ env.APP_VERSION }}.ipa
-            src/build/Build/Products/Release-iphoneos/PhotoSweep.app
+          path: src/PhotoSweep-V${{ env.APP_VERSION }}.ipa
           if-no-files-found: error
+          compression-level: 0
